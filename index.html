@@ -9,28 +9,40 @@
   <body>
     <main>
       <div class="hero">
-        <div class="logo"></div>
-        <div class="credits"></div>
+        <div class="logo"><img src="./images/odin-lined.png" alt="Outline of Odin.">THE ODIN PROJECT:  FORMS</div>
+        <div class="credits">Image from <a href="https://pxhere.com/en/photo/1045343" target="_blank">pxhere.com</a></div>
       </div>
       <div class="form-container">
-        <p>intro stuff</p>
-        <p>more intro stuff</p>
+        <p class="welcome">Welcome to my project submission for forms. This project demonstrates the use of various inputs, how to use client-side validation and form styling. </p>
+        <p>Please visit my <a href="https://github.com/Cryosonic/odin-form" target="_blank">github</a> page for further projects, suggest improvements or report bugs.</p>
         <form action="" method="POST">
           <div class="input">
-            <legend>Let's do this! or something similar</legend>
+            <legend>Please enter your details</legend>
             <fieldset>
-              <label for="first-name">FIRST NAME</label>
-              <input type="text" name="first-name" placeholder="John" minlength="2" maxlength="16" required>
-              <label for="last-name">LAST NAME</label>
-              <input type="text" name="last-name" placeholder="Doe" minlength="2" maxlength="16" required>
-              <label for="email">EMAIL</label>
-              <input type="email" name="email" placeholder="John-Doe@mail.com" required>
-              <label for="telephone">PHONE NUMBER</label>
-              <input type="tel" name="telephone" placeholder="5555 555 5555" minlength="11" maxlength="13" required>
-              <label for="password">PASSWORD</label>
-              <input type="password" name="password" placeholder="Password" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*[\d]).{8,30}$" required>
-              <label for="confirm">CONFIRM PASSWORD</label>
-              <input type="password" name="confirm" placeholder="Confirm Password" patter="^(?=.*[a-z])(?=.*[A-Z])(?=.*[\d]).{8,30}$" required>
+              <div class="field">
+                <input type="text" name="first-name" placeholder="eg. John" minlength="2" maxlength="16" required>
+                <label for="first-name">FIRST NAME</label>
+              </div>
+              <div class="field">
+                <input type="text" name="last-name" placeholder="eg. Doe" minlength="2" maxlength="16" required>
+                <label for="last-name">LAST NAME</label>
+              </div>
+              <div class="field">
+                <input type="email" name="email" placeholder="eg. John-Doe@mail.com" required>
+                <label for="email">EMAIL</label>
+              </div>
+              <div class="field">
+                <input type="tel" name="telephone" placeholder="eg. 5555 555 5555" minlength="11" maxlength="13" required>
+                <label for="telephone">PHONE NUMBER</label>
+              </div>
+              <div class="field">
+                <input type="password" name="password" placeholder="Password" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*[\d]).{8,30}$" required>
+                <label for="password">PASSWORD</label>
+              </div>
+              <div class="field">
+                <input type="password" name="confirm" placeholder="Confirm Password" patter="^(?=.*[a-z])(?=.*[A-Z])(?=.*[\d]).{8,30}$" required>
+                <label for="confirm">CONFIRM PASSWORD</label>
+              </div>
             </fieldset>
           </div>
           <button type="submit">Create Account</button>
