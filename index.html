@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=screen-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Sign-Up Form: The Odin Project input and form lesson</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+      <div class="hero">
+        <div class="logo"></div>
+        <div class="credits"></div>
+      </div>
+      <div class="form-container">
+        <p>intro stuff</p>
+        <p>more intro stuff</p>
+        <form action="" method="POST">
+          <div class="input">
+            <legend>Let's do this! or something similar</legend>
+            <fieldset>
+              <label for="first-name">FIRST NAME</label>
+              <input type="text" name="first-name" minlength="2" maxlength="16" required>
+              <label for="last-name">LAST NAME</label>
+              <input type="text" name="last-name" minlength="2" maxlength="16" required>
+              <label for="email">EMAIL</label>
+              <input type="email" name="email" required>
+              <label for="telephone">PHONE NUMBER</label>
+              <input type="tel" name="telephone" minlength="11" required>
+              <label for="password">PASSWORD</label>
+              <input type="password" name="password" pattern="" required>
+              <label for="confirm">CONFIRM PASSWORD</label>
+              <input type="password" name="confirm" pattern="" required>
+            </fieldset>
+          </div>
+          <button type="submit">Create Account</button>
+        </form>
+        <div class="sign-in"><p>Already have an account? <span>Log in</span></p></div>
+      </div>
+    </main>
+  </body>
+</html>
