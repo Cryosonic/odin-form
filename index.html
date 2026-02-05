@@ -20,17 +20,17 @@
             <legend>Let's do this! or something similar</legend>
             <fieldset>
               <label for="first-name">FIRST NAME</label>
-              <input type="text" name="first-name" minlength="2" maxlength="16" required>
+              <input type="text" name="first-name" placeholder="John" minlength="2" maxlength="16" required>
               <label for="last-name">LAST NAME</label>
-              <input type="text" name="last-name" minlength="2" maxlength="16" required>
+              <input type="text" name="last-name" placeholder="Doe" minlength="2" maxlength="16" required>
               <label for="email">EMAIL</label>
-              <input type="email" name="email" required>
+              <input type="email" name="email" placeholder="John-Doe@mail.com" required>
               <label for="telephone">PHONE NUMBER</label>
-              <input type="tel" name="telephone" minlength="11" required>
+              <input type="tel" name="telephone" placeholder="5555 555 5555" minlength="11" maxlength="13" required>
               <label for="password">PASSWORD</label>
-              <input type="password" name="password" pattern="" required>
+              <input type="password" name="password" placeholder="Password" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*[\d]).{8,30}$" required>
               <label for="confirm">CONFIRM PASSWORD</label>
-              <input type="password" name="confirm" pattern="" required>
+              <input type="password" name="confirm" placeholder="Confirm Password" patter="^(?=.*[a-z])(?=.*[A-Z])(?=.*[\d]).{8,30}$" required>
             </fieldset>
           </div>
           <button type="submit">Create Account</button>
